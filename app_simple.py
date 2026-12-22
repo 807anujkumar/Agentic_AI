@@ -2,7 +2,7 @@ from agentic_chatbot_backend import chatbot
 from langchain_core.messages import BaseMessage, HumanMessage
 import streamlit as st
 
-st.title("Agentic Chatbot with LangGraph")
+st.title("Agentic Chatbot")
 
 CONFIG = {'configurable': {'thread_id': 'thread-1'}}
 
